@@ -71,3 +71,7 @@ main.wait{opacity:.55}
 .vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px;margin-block:18px 34px}.vids .vid{grid-template-columns:minmax(0,1fr);align-content:start;gap:12px;margin:0}.vids .vid.on{grid-column:1/-1}.vids .vid a{display:inline-block;font-size:15px;margin-top:6px}
 @media(max-width:600px){.vid{grid-template-columns:minmax(0,1fr);gap:10px}.vids .vid{margin:0}}
 @media(prefers-reduced-motion:reduce){.vid>button svg{transition:none}}
+/* the disclosure at the top of every page; an open menu or search on a small screen needs its place */
+.made{margin-left:296px;background:var(--band);border-bottom:1px solid var(--rule);padding:12px 24px}.made p{margin:0 auto;max-width:860px;font-size:16px;line-height:1.5}
+@media(max-width:1000px){.made{margin-left:0;padding-inline:16px}body:has(#nav.open,#find.open) .made{display:none}}
+@media print{.made{margin-left:0;padding-inline:0;border:0}}
